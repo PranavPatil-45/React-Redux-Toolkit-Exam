@@ -1,6 +1,4 @@
-Absolutely! Here's a polished and visually appealing `README.md` for your **Product Management System** project using React, Redux, and Bootstrap, with your details and GitHub link included. I’ve added some icons (via Unicode emojis) that look attractive and professional. You can also replace them with SVGs later if you want.
 
-markdown
 # 🛒 Product Management System
 
 ![React](https://img.shields.io/badge/React-18-blue?logo=react&logoColor=white)
